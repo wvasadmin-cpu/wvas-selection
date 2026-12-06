@@ -115,6 +115,11 @@ export default async function ApplyPage() {
         our obligations under UK GDPR. You may ask to view, update or remove your data at any time by contacting the
         Membership Secretary: WVASMembersec@gmail.com
       </p>
+      <p className="text-sm italic text-base-content/70">
+        If your application is successful, the Society would like to use images of your artwork, and photos of you at
+        Society events, on its website and social media. Your work will always be credited and you keep the copyright.
+        You can change your mind at any time by letting the Membership Secretary know.
+      </p>
     </>
   );
 
