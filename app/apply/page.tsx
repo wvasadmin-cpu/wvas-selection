@@ -108,18 +108,20 @@ export default async function ApplyPage() {
         </p>
       </Section>
 
-      <p className="text-sm italic text-base-content/70">
-        The Welland Valley Art Society collects personal data from its members solely for the purposes of managing
-        membership, communications and society activities. We do not sell, share or pass on your personal data to any
-        third party for marketing or commercial purposes. Your data is held securely and used only in accordance with
-        our obligations under UK GDPR. You may ask to view, update or remove your data at any time by contacting the
-        Membership Secretary: WVASMembersec@gmail.com
-      </p>
-      <p className="text-sm italic text-base-content/70">
-        If your application is successful, the Society would like to use images of your artwork, and photos of you at
-        Society events, on its website and social media. Your work will always be credited and you keep the copyright.
-        You can change your mind at any time by letting the Membership Secretary know.
-      </p>
+      <div className="-mt-4 space-y-3 text-sm italic text-base-content/70">
+        <p>
+          The Welland Valley Art Society collects personal data from its members solely for the purposes of managing
+          membership, communications and society activities. We do not sell, share or pass on your personal data to any
+          third party for marketing or commercial purposes. Your data is held securely and used only in accordance with
+          our obligations under UK GDPR. You may ask to view, update or remove your data at any time by contacting the
+          Membership Secretary: WVASMembersec@gmail.com
+        </p>
+        <p>
+          If your application is successful, the Society would like to use images of your artwork, and photos of you at
+          Society events, on its website and social media. Your work will always be credited and you keep the copyright.
+          You can change your mind at any time by letting the Membership Secretary know.
+        </p>
+      </div>
     </>
   );
 
