@@ -6,7 +6,7 @@ export const WVAS_HOME = "https://www.wellandvalleyartsociety.co.uk/";
 export default function SiteHeader({ title, homeLink = false }: { title: string; homeLink?: boolean }) {
   return (
     <header className="site-header bg-primary border-b-[3px] border-secondary print:hidden">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 py-5 flex items-center gap-4 sm:gap-5">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 py-5 flex flex-wrap sm:flex-nowrap items-center gap-x-4 gap-y-3 sm:gap-5">
         <Image
           src="/wvas-mark.jpg"
           alt="Welland Valley Art Society"
@@ -24,7 +24,7 @@ export default function SiteHeader({ title, homeLink = false }: { title: string;
         {homeLink && (
           <a
             href={WVAS_HOME}
-            className="flex-shrink-0 self-start sm:self-center text-sm text-primary-content/85 underline underline-offset-4 decoration-primary-content/40 hover:text-primary-content hover:decoration-primary-content"
+            className="order-first w-full text-right -mb-1 sm:order-none sm:w-auto sm:mb-0 flex-shrink-0 text-sm text-primary-content/85 underline underline-offset-4 decoration-primary-content/40 hover:text-primary-content hover:decoration-primary-content"
           >
             <span aria-hidden="true">←</span> <span className="hidden sm:inline">Back to </span>WVAS homepage
           </a>
