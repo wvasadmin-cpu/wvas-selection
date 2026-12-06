@@ -12,7 +12,7 @@ export default function JoinLayout({ children }: { children: React.ReactNode }) 
     // The application forms can have their own colour scheme (FORM_THEME), separate
     // from the exhibition green and gold used by the judging and admin pages.
     <div data-theme={FORM_THEME} data-form-theme className="min-h-screen bg-base-100 text-base-content">
-      <SiteHeader title="Associate Membership Application" />
+      <SiteHeader title="Associate Membership Application" homeLink />
       <main className="max-w-3xl mx-auto px-4 sm:px-6 py-8">{children}</main>
     </div>
   );
