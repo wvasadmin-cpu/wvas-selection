@@ -118,7 +118,7 @@ export default async function ApplyPage() {
         </p>
         <p>
           If your application is successful, the Society would like to use images of your artwork, and photos of you at
-          Society events, on its website and social media. Your work will always be credited and you keep the copyright.
+          Society events, on its website and social media. Your work will be credited wherever possible, and you keep the copyright.
           You can change your mind at any time by letting the Membership Secretary know.
         </p>
       </div>
