@@ -110,16 +110,15 @@ export default async function ApplyPage() {
 
       <div className="-mt-4 space-y-3 text-sm italic text-base-content/70">
         <p>
-          The Welland Valley Art Society collects personal data from its members solely for the purposes of managing
-          membership, communications and society activities. We do not sell, share or pass on your personal data to any
-          third party for marketing or commercial purposes. Your data is held securely and used only in accordance with
-          our obligations under UK GDPR. You may ask to view, update or remove your data at any time by contacting the
-          Membership Secretary: WVASMembersec@gmail.com
+          We collect your personal data only to manage membership, communications, Society activities and promoting the
+          Society. We never sell it or share it with anyone for marketing or commercial purposes, and we hold it securely in
+          line with UK GDPR. You can ask to see, update or remove your data at any time by contacting the Membership
+          Secretary: WVASMembersec@gmail.com
         </p>
         <p>
-          If your application is successful, the Society would like to use images of your artwork, and photos of you at
-          Society events, on its website and social media. Your work will be credited wherever possible, and you keep the copyright.
-          You can change your mind at any time by letting the Membership Secretary know.
+          If your application is successful, we&apos;d like to use images of your artwork, and photos of you at Society
+          events, on our website and social media to promote the Society. We&apos;ll credit your work wherever possible and
+          you keep the copyright. You can change your mind at any time by telling the Membership Secretary.
         </p>
       </div>
     </>
