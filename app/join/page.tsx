@@ -52,11 +52,10 @@ export default function JoinPage() {
           </section>
 
           <p className="text-sm italic text-base-content/70">
-            The Welland Valley Art Society collects personal data from its members solely for the purposes of managing
-            membership, communications and society activities. We do not sell, share or pass on your personal data to
-            any third party for marketing or commercial purposes. Your data is held securely and used only in accordance
-            with our obligations under UK GDPR. You may ask to view, update or remove your data at any time by
-            contacting the Membership Secretary: WVASMembersec@gmail.com
+            We collect your personal data only to manage membership, communications, Society activities and promoting
+            the Society. We never sell it or share it with anyone for marketing or commercial purposes, and we hold it
+            securely in line with UK GDPR. You can ask to see, update or remove your data at any time by contacting the
+            Membership Secretary: WVASMembersec@gmail.com
           </p>
         </>
       }
